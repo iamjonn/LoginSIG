@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Gráfica JB</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            /* Se tiver a imagem de fundo, descomente a linha abaixo */
+            background-image: url('background.png');
+            background-color: #f4f1ea; /* Cor aproximada do fundo */
+            background-size: cover;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .card-login {
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+            max-width: 900px;
+            width: 90%;
+            border: none;
+        }
+
+        /* Coluna da Esquerda (Logo Artística) */
+        .left-panel {
+            background-color: #fcfbf9; /* Levemente off-white para combinar com a imagem */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .left-panel img {
+            max-width: 80%;
+            height: auto;
+        }
+
+        /* Coluna da Direita (Formulário) */
+        .right-panel {
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo-main {
+            width: 250px;
+            margin-bottom: 2rem;
+        }
+
+        /* Estilização dos Inputs Arredondados */
+        .input-group-text {
+            background-color: #eaeaea;
+            border: none;
+            border-top-left-radius: 50px;
+            border-bottom-left-radius: 50px;
+            padding-left: 20px;
+            color: #6c757d;
+        }
+
+        .form-control {
+            background-color: #eaeaea;
+            border: none;
+            border-top-right-radius: 50px;
+            border-bottom-right-radius: 50px;
+            padding: 12px;
+        }
+        
+        .form-control:focus {
+            background-color: #eaeaea;
+            box-shadow: none;
+            border: 1px solid #ced4da;
+        }
+
+        /* Botão Acessar */
+        .btn-custom {
+            background-color: #2680eb; /* Azul da Gráfica JB */
+            color: white;
+            border-radius: 50px;
+            padding: 10px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            transition: all 0.3s;
+        }
+
+        .btn-custom:hover {
+            background-color: #1a5bb5;
+            color: white;
+        }
+
+        .security-text {
+            font-size: 0.75rem;
+            color: #aaa;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .forgot-password {
+            color: #6c757d;
+            text-decoration: none;
+            font-size: 0.9rem;
+            margin-top: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .forgot-password:hover {
+            color: #2680eb;
+        }
+
+        /* Rodapé do Form */
+        .footer-info {
+            margin-top: 3rem;
+            font-size: 0.75rem;
+            color: #333;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .version-tag {
+            color: #28a745; /* Verde do texto da versão */
+            font-weight: bold;
+        }
+
+        #div_direita {
+            background-color: #cefbcd75;
+            border-left: 2px solid #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card card-login">
+        <div class="row g-0">
+            <div class="col-md-6 left-panel d-none d-md-flex">
+                <img src="logo_2026.gif" alt="Um legado de excelência">
+            </div>
+
+            <div id="div_direita" class="col-md-6 right-panel">
+                <img src="logo_jb_azul.png" alt="Gráfica JB" class="logo-main">
+
+                <form style="width: 100%;">
+                    <div class="input-group mb-3">
+                        <span class="input-group-text"><i class="fas fa-user"></i></span>
+                        <input type="text" class="form-control" placeholder="Nome" aria-label="Nome">
+                    </div>
+
+                    <div class="input-group mb-2">
+                        <span class="input-group-text"><i class="fas fa-lock"></i></span>
+                        <input type="password" class="form-control" placeholder="Senha" aria-label="Senha">
+                    </div>
+
+                    <p class="security-text">
+                        Sua senha é criptografada e totalmente segura
+                    </p>
+
+                    <div class="d-grid gap-2">
+                        <button class="btn btn-custom" type="button">ACESSAR</button>
+                    </div>
+
+                    <div class="d-flex justify-content-center">
+                        <a href="#" class="forgot-password">
+                            <i class="fas fa-lock"></i> Esqueci minha senha
+                        </a>
+                    </div>
+                    
+                    <div class="footer-info">
+                        <span><i class="fab fa-windows"></i> Acesso via Windows</span>
+                        <span class="version-tag"><i class="fas fa-code-branch"></i> v3.5.5 / bc4625fec</span>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
